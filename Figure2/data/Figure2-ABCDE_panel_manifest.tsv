@@ -1,0 +1,6 @@
+panel	analysis	source_data	pdf	png	database_snapshot
+A	Sequence-context frequency difference	Figure2-A_motif_source.tsv	Figure2-A_sequence_context.pdf	Figure2-A_sequence_context.png	2026-08-11T03:15:36Z
+B	IUPred3 local disorder propensity	Figure2-B_IDR_propensity_source.tsv	Figure2-B_IDR_propensity.pdf	Figure2-B_IDR_propensity.png	2026-08-11T03:15:36Z
+C	Protein-stratified StructureMap enrichment	Figure2-C_StructureMap_enrichment_source.tsv	Figure2-C_StructureMap_enrichment.pdf	Figure2-C_StructureMap_enrichment.png	2026-08-11T03:15:36Z
+D	Local evolutionary conservation	Figure2-D_conservation_source.tsv	Figure2-D_conservation.pdf	Figure2-D_conservation.png	2026-08-11T03:15:36Z
+E	Protein-stratified exact-lysine modification interplay	Figure2-E_modification_interplay_source.tsv	Figure2-E_modification_interplay.pdf	Figure2-E_modification_interplay.png	2026-08-11T03:15:36Z

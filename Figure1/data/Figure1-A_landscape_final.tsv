@@ -1,0 +1,27 @@
+modification	abbreviation	site_count	protein_count	acylationdb_proteomics_sites	literature_disease_enzyme_sites	external_database_supplement_sites	proteomics_source_sites	literature_source_sites	functional_source_sites	disease_source_sites	enzyme_source_sites	external_source_sites	dataset_count	dataset_pmid_count	reported_site_count	Cancer	Disease	Health	Cell	Mixed	Tissue	snapshot_time	mod_key
+Acetylation	Kac	96532	12257	75955	2300	18277	75955	706	679	16212	187	55822	33	26	203816	16	3	14	24	0	9	2026-08-11T01:23:58Z	acetylation
+2-hydroxyisobutyrylation	Khib	61367	8096	60606	81	680	60606	20	19	13128	13	9053	19	16	120402	11	7	1	10	0	9	2026-08-11T01:23:58Z	2-hydroxyisobutyrylation
+Lactylation	Kla	51725	8029	51633	57	35	51633	200	198	6701	110	299	71	50	195318	52	11	8	46	0	25	2026-08-11T01:23:58Z	lactylation
+Crotonylation	Kcr	41584	6926	40552	111	921	40552	63	44	5536	45	12053	32	30	161690	18	9	5	21	0	11	2026-08-11T01:23:58Z	crotonylation
+Succinylation	Ksucc	18452	3739	17756	126	570	17756	158	155	2912	96	5029	42	34	47496	22	14	6	24	0	18	2026-08-11T01:23:58Z	succinylation
+Malonylation	Kmal	13690	3444	10000	377	3313	10000	23	23	1939	9	5510	18	13	13755	6	10	2	7	0	11	2026-08-11T01:23:58Z	malonylation
+β-Hydroxybutyrylation	Kbhb	11438	4104	10384	115	939	10384	27	21	1813	18	3109	4	4	13188	3	0	1	3	0	1	2026-08-11T01:23:58Z	β-hydroxybutyrylation
+Isonicotinylation	Kinic	8815	2244	8645	26	144	8645	1	1	755	1	189	4	1	16178	4	0	0	4	0	0	2026-08-11T01:23:58Z	isonicotinylation
+Palmitoylation	Cpal	4182	2052	2939	282	961	2939	218	210	483	97	1691	6	6	3710	5	0	1	6	0	0	2026-08-11T01:23:58Z	palmitoylation
+Propionylation	Kpr	2230	615	2176	26	28	2176	18	5	289	12	48	1	1	2176	0	1	0	0	0	1	2026-08-11T01:23:58Z	propionylation
+Benzoylation	Kbz	1922	889	1798	7	117	1798	9	3	183	3	164	5	4	2793	4	0	1	5	0	0	2026-08-11T01:23:58Z	benzoylation
+Butyrylation	Kbu	787	416	567	47	173	567	11	2	102	1	229	1	1	570	1	0	0	1	0	0	2026-08-11T01:23:58Z	butyrylation
+Methacrylation	Kmea	425	209	237	26	162	237	7	7	58	2	215	4	3	166	0	2	2	4	0	0	2026-08-11T01:23:58Z	methacrylation
+Glutarylation	Kglu	291	54	21	63	207	21	16	15	54	13	264	2	2	22	1	1	0	1	0	1	2026-08-11T01:23:58Z	glutarylation
+Myristoylation	Kmyr	259	255	146	28	85	146	40	8	48	7	201	5	5	371	0	2	3	5	0	0	2026-08-11T01:23:58Z	myristoylation
+Acetoacetylation	Kacac	158	84	155	3	0	155	11	2	40	1	0	2	2	162	1	0	1	2	0	0	2026-08-11T01:23:58Z	acetoacetylation
+Pyruvylation	Kpy	94	74	93	1	0	93	4	1	5	1	0	2	2	93	0	0	2	2	0	0	2026-08-11T01:23:58Z	pyruvylation
+Formylation	Kfo	40	15	38	2	0	38	2	2	21	0	0	1	1	38	1	0	0	0	1	0	2026-08-11T01:23:58Z	formylation
+Stearoylation	Cst	25	11	0	6	19	0	5	3	3	3	21	0	0	0	0	0	0	0	0	0	2026-08-11T01:23:58Z	stearoylation
+N-terminal formylmethionine	Mfo	8	8	7	1	0	7	1	0	0	1	0	1	1	7	1	0	0	1	0	0	2026-08-11T01:23:58Z	n-terminal formylmethionine
+Lipoylation	Klip	7	5	5	2	0	5	7	5	2	6	6	1	1	5	0	0	1	1	0	0	2026-08-11T01:23:58Z	lipoylation
+Oleoylation	Cole	5	4	0	5	0	0	5	5	2	2	0	0	0	0	0	0	0	0	0	0	2026-08-11T01:23:58Z	oleoylation
+HMGylation	Khmg	3	2	0	3	0	0	3	1	0	1	0	0	0	0	0	0	0	0	0	0	2026-08-11T01:23:58Z	hmgylation
+Octanoylation	Koct	3	3	0	3	0	0	3	2	1	1	1	0	0	0	0	0	0	0	0	0	2026-08-11T01:23:58Z	octanoylation
+Isobutyrylation	Kibu	2	1	0	2	0	0	2	2	0	0	0	0	0	0	0	0	0	0	0	0	2026-08-11T01:23:58Z	isobutyrylation
+Methylmalonylation	Kmmal	1	1	0	1	0	0	1	1	1	1	0	0	0	0	0	0	0	0	0	0	2026-08-11T01:23:58Z	methylmalonylation

@@ -1,0 +1,8 @@
+panel	content	width_mm	height_mm	plot_script	pdf_output	png_output
+A	Acylation landscape	195	90	plot_Figure1A_data_landscape.R	Figure1-A_data_landscape.pdf	Figure1-A_data_landscape.png
+B	Paired dataset protein and site counts	82	85	plot_Figure1B_dataset_paired_box.R	Figure1-B_dataset_paired_box.pdf	Figure1-B_dataset_paired_box.png
+C	Unique site-count distribution per protein	74	85	plot_Figure1CD_site_distribution_kegg.R	Figure1-C_protein_site_count_distribution.pdf	Figure1-C_protein_site_count_distribution.png
+D	Top-30% KEGG top-10 enrichment	101	85	plot_Figure1CD_site_distribution_kegg.R	Figure1-D_top30pct_KEGG_top10.pdf	Figure1-D_top30pct_KEGG_top10.png
+E	Top-20 writers, erasers and readers	190	240	plot_Figure1E_top20_regulators.R	Figure1-E_top20_writers_erasers_readers.pdf	Figure1-E_top20_writers_erasers_readers.png
+F	Database site-count heatmap	190	240	plot_Figure1F_database_site_heatmap.R	Figure1-F_database_site_heatmap.pdf	Figure1-F_database_site_heatmap.png
+S1	Zero-site protein KEGG top-10 enrichment	85	85	plot_Figure1S1_zero_site_KEGG.R	Figure1-S1_zero_site_KEGG_top10.pdf	Figure1-S1_zero_site_KEGG_top10.png

@@ -1,0 +1,6 @@
+stage_order	stage	unique_sites	snapshot_time
+1	"Canonical QC sites"	23100	"2026-08-12 19:10:07 CST"
+2	"Eligible differential sites"	20032	"2026-08-12 19:10:07 CST"
+3	">=2 datasets and publications"	911	"2026-08-12 19:10:07 CST"
+4	">=80% direction agreement"	732	"2026-08-12 19:10:07 CST"
+5	"Exact disease/enzyme convergence"	19	"2026-08-12 19:10:07 CST"

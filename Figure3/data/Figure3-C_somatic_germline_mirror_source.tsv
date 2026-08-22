@@ -1,0 +1,23 @@
+display_order	modification	abbreviation	mutation_type	exact_site_count	rate_pct	total_sites	distinct_overlap_sites	both_types_sites
+1	"Propionylation"	"Kpr"	"Germline disease variant"	85	3.81165919282511	2230	285	6
+1	"Propionylation"	"Kpr"	"Somatic cancer mutation"	206	9.23766816143498	2230	285	6
+2	"Palmitoylation"	"Cpal"	"Germline disease variant"	104	2.48684839789574	4182	375	11
+2	"Palmitoylation"	"Cpal"	"Somatic cancer mutation"	282	6.74318507890961	4182	375	11
+3	"Benzoylation"	"Kbz"	"Germline disease variant"	37	1.92507804370447	1922	183	4
+3	"Benzoylation"	"Kbz"	"Somatic cancer mutation"	150	7.80437044745057	1922	183	4
+4	"Succinylation"	"Ksucc"	"Germline disease variant"	355	1.92391068718838	18452	1830	39
+4	"Succinylation"	"Ksucc"	"Somatic cancer mutation"	1514	8.20507262085411	18452	1830	39
+5	"Malonylation"	"Kmal"	"Germline disease variant"	233	1.70197224251278	13690	1370	25
+5	"Malonylation"	"Kmal"	"Somatic cancer mutation"	1162	8.48794740686633	13690	1370	25
+6	"2-hydroxyisobutyrylation"	"Khib"	"Germline disease variant"	962	1.56761777502567	61367	6050	135
+6	"2-hydroxyisobutyrylation"	"Khib"	"Somatic cancer mutation"	5223	8.51108902178696	61367	6050	135
+7	"Acetylation"	"Kac"	"Germline disease variant"	1395	1.44511664525753	96532	9249	165
+7	"Acetylation"	"Kac"	"Somatic cancer mutation"	8019	8.307089876932	96532	9249	165
+8	"Lactylation"	"Kla"	"Germline disease variant"	733	1.41710971483809	51725	4908	85
+8	"Lactylation"	"Kla"	"Somatic cancer mutation"	4260	8.23586273562107	51725	4908	85
+9	"Crotonylation"	"Kcr"	"Germline disease variant"	568	1.3659099653713	41584	3876	69
+9	"Crotonylation"	"Kcr"	"Somatic cancer mutation"	3377	8.12091188918815	41584	3876	69
+10	"Isonicotinylation"	"Kinic"	"Germline disease variant"	119	1.34997163925128	8815	754	9
+10	"Isonicotinylation"	"Kinic"	"Somatic cancer mutation"	644	7.3057288712422	8815	754	9
+11	"β-Hydroxybutyrylation"	"Kbhb"	"Germline disease variant"	144	1.25896135688057	11438	1051	21
+11	"β-Hydroxybutyrylation"	"Kbhb"	"Somatic cancer mutation"	928	8.11330652211925	11438	1051	21
